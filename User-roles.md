@@ -11,7 +11,7 @@
 | **Role** | **Publish site** | **Edit site settings** | **Delete site** | **Edit theme** | **Invite users** |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | Admin | ✓ | ✓ | ✓ | ✓ | ✓ | 
-| Publisher | | | | | |
+| Publisher | ✓ | | | | |
 | Editor | | | | | |
 | Writer | | | | | |
 | Reader | | | | | |
