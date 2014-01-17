@@ -4,7 +4,7 @@
 | Admin | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Publisher | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Editor | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Writer |  | ✓ |  | ✓ |  | ✓ |
+| Writer | ✓ | ✓ |  | ✓ |  | ✓ |
 | Reader | ✓ |  |  |  |  |  |
 
 ### Other permissions
