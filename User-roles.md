@@ -3,7 +3,7 @@
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Admin | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Publisher | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Writer | ✓ | ✓ |  | ✓ |  |  | ✓ | ✓ | |
+| Writer | ✓ | ✓ (drafts only) |  | ✓ |  |  | ✓ | ✓ | |
 
 ### Other permissions
 | **Role** | **Publish site** | **Edit site settings** | **Delete site** | **Edit theme** | **Invite users** |
